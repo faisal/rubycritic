@@ -45,7 +45,7 @@ Gem::Specification.new do |spec|
 
   spec.add_development_dependency 'bundler', '>= 2.0.0'
   if RUBY_PLATFORM == 'java'
-    spec.add_development_dependency 'jar-dependencies', '~> 0.5.5'
+    spec.add_development_dependency 'jar-dependencies', '~> 0.6.2'
     spec.add_development_dependency 'pry-debugger-jruby'
   else
     spec.add_development_dependency 'byebug', '~> 13.0', '>= 10.0'
